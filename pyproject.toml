@@ -1,0 +1,7 @@
+[project]
+name = "caption-timing-repair-workbench"
+description = "Caption timeline repair for small video editing studios"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
